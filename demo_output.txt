@@ -1,0 +1,84 @@
+
+Q: What is the efficiency of monocrystalline solar panels?
+  BM25 top-3 : ['01_solar_energy.md::1', '01_solar_energy.md::0', '01_solar_energy.md::4']
+  Dense top-3: ['01_solar_energy.md::1', '01_solar_energy.md::3', '01_solar_energy.md::2']
+  RRF  top-3 : ['01_solar_energy.md::1', '01_solar_energy.md::0', '01_solar_energy.md::3']
+Final context:
+  rerank=6.04 rrf=0.0328       01_solar_energy.md::1              [Solar Energy > Photovoltaic panels]
+  rerank=-7.85 rrf=0.0292      03_energy_storage.md::1            [Energy Storage > Lithium-ion batteries]
+  rerank=-8.51 rrf=0.0318      01_solar_energy.md::0              [Solar Energy]
+  rerank=-8.79 rrf=0.0315      01_solar_energy.md::3              [Solar Energy > Capacity factor and costs]
+
+Answer (local-extractive):
+Typical commercial monocrystalline panels reach efficiencies of 20 to 23 percent, while polycrystalline panels are usually between 15 and 18 percent. [01_solar_energy.md::1]
+------------------------------------------------------------------------------
+
+Q: Why is offshore wind more productive than onshore wind?
+  BM25 top-3 : ['02_wind_energy.md::2', '02_wind_energy.md::3', '02_wind_energy.md::0']
+  Dense top-3: ['02_wind_energy.md::2', '02_wind_energy.md::3', '02_wind_energy.md::1']
+  RRF  top-3 : ['02_wind_energy.md::2', '02_wind_energy.md::3', '02_wind_energy.md::0']
+Final context:
+  rerank=5.60 rrf=0.0328       02_wind_energy.md::2               [Wind Energy > Onshore and offshore wind]
+  rerank=4.79 rrf=0.0323       02_wind_energy.md::3               [Wind Energy > Capacity factor]
+  rerank=-6.35 rrf=0.0315      02_wind_energy.md::0               [Wind Energy]
+  rerank=-7.42 rrf=0.0308      02_wind_energy.md::4               [Wind Energy > Environmental considerations]
+
+Answer (local-extractive):
+Onshore wind typically has a capacity factor between 25 and 40 percent, while offshore wind often reaches 40 to 50 percent because of steadier winds. [02_wind_energy.md::3] Offshore wind farms are built at sea, where winds are stronger and more consistent. [02_wind_energy.md::2] Onshore wind farms are built on land and are generally cheaper to install and maintain. [02_wind_energy.md::2]
+------------------------------------------------------------------------------
+
+Q: Which storage technology is best for seasonal storage?
+  BM25 top-3 : ['03_energy_storage.md::3', '06_electric_vehicles.md::3', '03_energy_storage.md::0']
+  Dense top-3: ['03_energy_storage.md::0', '03_energy_storage.md::2', '03_energy_storage.md::4']
+  RRF  top-3 : ['03_energy_storage.md::0', '03_energy_storage.md::3', '03_energy_storage.md::2']
+Final context:
+  rerank=5.81 rrf=0.0320       03_energy_storage.md::3            [Energy Storage > Other technologies]
+  rerank=-1.80 rrf=0.0323      03_energy_storage.md::0            [Energy Storage]
+  rerank=-2.31 rrf=0.0305      03_energy_storage.md::1            [Energy Storage > Lithium-ion batteries]
+  rerank=-4.91 rrf=0.0318      03_energy_storage.md::2            [Energy Storage > Pumped hydro storage]
+
+Answer (local-extractive):
+Green hydrogen, produced by electrolysis using renewable electricity, can provide long-duration and seasonal storage, although its round-trip efficiency is low, around 30 to 40 percent. [03_energy_storage.md::3]
+------------------------------------------------------------------------------
+
+Q: How do governments encourage renewable energy?
+  BM25 top-3 : ['05_grid_and_policy.md::2', '03_energy_storage.md::3', '05_grid_and_policy.md::1']
+  Dense top-3: ['05_grid_and_policy.md::2', '05_grid_and_policy.md::1', '04_hydropower_geothermal.md::0']
+  RRF  top-3 : ['05_grid_and_policy.md::2', '05_grid_and_policy.md::1', '04_hydropower_geothermal.md::0']
+Final context:
+  rerank=2.56 rrf=0.0328       05_grid_and_policy.md::2           [Electricity Grids and Energy Policy > Policy instruments]
+  rerank=-4.79 rrf=0.0320      05_grid_and_policy.md::1           [Electricity Grids and Energy Policy > Integrating renewables]
+  rerank=-7.32 rrf=0.0315      04_hydropower_geothermal.md::0     [Hydropower and Geothermal Energy > Hydropower]
+  rerank=-7.66 rrf=0.0288      03_energy_storage.md::0            [Energy Storage]
+
+Answer (local-extractive):
+Governments use several instruments to accelerate clean energy: - Feed-in tariffs guarantee a fixed price for renewable electricity over a long period. [05_grid_and_policy.md::2]
+------------------------------------------------------------------------------
+
+Q: How fast can a DC fast charger charge an EV?
+  BM25 top-3 : ['06_electric_vehicles.md::2', '01_solar_energy.md::1']
+  Dense top-3: ['06_electric_vehicles.md::2', '06_electric_vehicles.md::3', '06_electric_vehicles.md::0']
+  RRF  top-3 : ['06_electric_vehicles.md::2', '01_solar_energy.md::1', '06_electric_vehicles.md::3']
+Final context:
+  rerank=8.75 rrf=0.0328       06_electric_vehicles.md::2         [Electric Vehicles > Charging]
+  rerank=-5.32 rrf=0.0159      06_electric_vehicles.md::0         [Electric Vehicles]
+  rerank=-6.11 rrf=0.0161      06_electric_vehicles.md::3         [Electric Vehicles > Benefits and challenges]
+  rerank=-8.07 rrf=0.0156      06_electric_vehicles.md::1         [Electric Vehicles > Types of electric vehicles]
+
+Answer (local-extractive):
+DC fast charging delivers 50 to 350 kW and can charge many EVs from 10 to 80 percent in 20 to 40 minutes. [06_electric_vehicles.md::2]
+------------------------------------------------------------------------------
+
+Q: What is CdTe and how efficient is it?
+  BM25 top-3 : ['01_solar_energy.md::1', '06_electric_vehicles.md::3']
+  Dense top-3: ['01_solar_energy.md::1', '03_energy_storage.md::3', '01_solar_energy.md::3']
+  RRF  top-3 : ['01_solar_energy.md::1', '06_electric_vehicles.md::3', '03_energy_storage.md::3']
+Final context:
+  rerank=0.88 rrf=0.0328       01_solar_energy.md::1              [Solar Energy > Photovoltaic panels]
+  rerank=-5.89 rrf=0.0161      03_energy_storage.md::3            [Energy Storage > Other technologies]
+  rerank=-6.10 rrf=0.0143      03_energy_storage.md::1            [Energy Storage > Lithium-ion batteries]
+  rerank=-6.64 rrf=0.0152      03_energy_storage.md::2            [Energy Storage > Pumped hydro storage]
+
+Answer (local-extractive):
+Thin-film panels made from cadmium telluride (CdTe) are cheaper but less efficient, around 10 to 13 percent. [01_solar_energy.md::1]
+------------------------------------------------------------------------------
